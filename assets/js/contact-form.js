@@ -29,26 +29,6 @@
         if (first) first.focus();
       });
     }
-    // Black Week: exklusiven Rabattcode direkt im Danke-Fenster zeigen
-    var deal = window.gwcDeal;
-    if (deal && deal.active && !panel.querySelector(".gwc-deal-thanks")) {
-      var box = document.createElement("div");
-      box.className = "gwc-deal-thanks";
-      var label = document.createElement("p");
-      label.className = "gwc-deal-thanks-label";
-      label.textContent = "Hier ist Ihr exklusiver Black-Week-Rabattcode:";
-      var code = document.createElement("strong");
-      code.className = "gwc-deal-code";
-      code.textContent = deal.code;
-      var note = document.createElement("p");
-      note.className = "gwc-deal-thanks-note";
-      note.textContent = "−20 % auf Dienstleistungen ab 2.000 €, −10 % unter 1.000 €. Nennen Sie den Code einfach bei der Buchung.";
-      box.appendChild(label);
-      box.appendChild(code);
-      box.appendChild(note);
-      var text = panel.querySelector(".gwc-thanks-text");
-      text.parentNode.insertBefore(box, text.nextSibling);
-    }
     form.hidden = true;
     panel.hidden = false;
     var rect = panel.getBoundingClientRect();
@@ -58,7 +38,7 @@
     panel.focus({ preventScroll: true });
   }
 
-  // Automatische Eingangsbestätigung (mit Rabattcode) über den eigenen Server.
+  // Automatische Eingangsbestätigung über den eigenen Server.
   // Fehler hier stören die eigentliche Anfrage nicht.
   function sendAutoReply(form) {
     var email = form.querySelector('[name="email"]');
