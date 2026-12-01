@@ -960,14 +960,29 @@
     // Load the scene clips one after another as soon as the previous one is
     // buffered (beach first: chapter 1 shows it), so they are ready before
     // the visitor gets there instead of being fetched mid-move.
+    var engaged = false, waiting = [];
+    var ENGAGE = ["wheel", "touchstart", "pointerdown", "keydown", "scroll"];
+    function engage() {
+      if (engaged) return;
+      engaged = true;
+      ENGAGE.forEach(function (n) { window.removeEventListener(n, engage); });
+      waiting.splice(0).forEach(function (fn) { fn(); });
+    }
+    function whenEngaged(fn) { if (engaged) fn(); else waiting.push(fn); }
+    ENGAGE.forEach(function (n) { window.addEventListener(n, engage, { passive: true }); });
     if (!saveData) {
       var chain = [isarVideo, strandVideo, strand2Video];
       chain.forEach(function (v, k) {
         v.addEventListener("canplaythrough", function () {
           // after the second beach clip, the Aktuelles/closing pictures too
           var next = function () { wake(k + 1); if (k === 2) warmTail(); };
-          if ("requestIdleCallback" in window) requestIdleCallback(next, { timeout: 2000 });
-          else setTimeout(next, 800);
+          var idle = function () {
+            if ("requestIdleCallback" in window) requestIdleCallback(next, { timeout: 2000 });
+            else setTimeout(next, 800);
+          };
+          // beach clip 1 right away; the later clips only once the visitor
+          // actually starts moving through the page
+          if (k === 0) idle(); else whenEngaged(idle);
         }, { once: true });
       });
     }
