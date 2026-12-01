@@ -620,3 +620,15 @@ body:has(.alt-scene) {
 .alt-stage video {
   will-change: transform;
 }
+
+/* Handy: Untertitel umbrechen statt rechts abschneiden */
+@media (max-width: 640px) {
+  .alt-sub {
+    white-space: normal;
+    text-wrap: balance;
+    line-height: 1.6;
+    padding: 0 8px;
+  }
+  .alt-sub::before,
+  .alt-sub::after { display: none; }
+}
