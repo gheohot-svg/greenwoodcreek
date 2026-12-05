@@ -39,3 +39,4 @@
 - 2026-11-28: /aktuelles/strand-daemmerung-nasser-sand/ aus dem Vorrat veröffentlicht (Hauptkeyword: strand nach sonnenuntergang fotografieren, Foto: fuertestrand-2.jpg)
 - 2026-11-30: /aktuelles/blumen-laden-fotografieren/ aus dem Vorrat veröffentlicht (Hauptkeyword: blumen im laden fotografieren, Foto: Produkftoto1.jpg)
 - 2026-12-05: /aktuelles/leuchtreklame-lichtspuren-fotografieren/ aus dem Vorrat veröffentlicht (Hauptkeyword: leuchtreklame fotografieren, Foto: Unternehmenfsotos auch bei Nacht.jpg)
+- 2026-12-05: Vorrat 14-weissabgleich-nacht-warm-neutral angelegt. Neues Foto lag als 'fuertestrand.jpg' im Ordner (Name schon in bilder.md vergeben, anderes Bild) und wurde auf dem Mac in 'Gasse-Wimpel-neutral_2026-12-05.jpg' umbenannt, damit beim Verschieben nichts überschrieben wird.
