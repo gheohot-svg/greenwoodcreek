@@ -31,3 +31,4 @@
 - 2026-11-26 Website-Bild produkt-uhr.webp -> /aktuelles/produktfotos-kosten/
 - 2026-11-28 fuertestrand-2.jpg -> /aktuelles/strand-daemmerung-nasser-sand/
 - 2026-11-30 Produkftoto1.jpg -> /aktuelles/blumen-laden-fotografieren/
+- 2026-12-05 Unternehmenfsotos auch bei Nacht.jpg -> /aktuelles/leuchtreklame-lichtspuren-fotografieren/

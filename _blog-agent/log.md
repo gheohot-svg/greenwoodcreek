@@ -38,3 +38,4 @@
 - 2026-11-28: Suchfragen als H2 eingebaut (PR, nicht direkt live): /aktuelles/produktfotos-onlineshop-checkliste/ (Hilfsmittel: Bilder und Beschreibungen), /aktuelles/blaue-stunde-fotografieren/ (Was ist die blaue Stunde?, Wann ist die beste Zeit zum Fotografieren?), /aktuelles/sonnenuntergang-fotografieren-moment-geniessen/ (Wie fotografiere ich einen Sonnenuntergang?), /aktuelles/imagefilm-kosten/ (Was kostet ein Imagefilm?)
 - 2026-11-28: /aktuelles/strand-daemmerung-nasser-sand/ aus dem Vorrat veröffentlicht (Hauptkeyword: strand nach sonnenuntergang fotografieren, Foto: fuertestrand-2.jpg)
 - 2026-11-30: /aktuelles/blumen-laden-fotografieren/ aus dem Vorrat veröffentlicht (Hauptkeyword: blumen im laden fotografieren, Foto: Produkftoto1.jpg)
+- 2026-12-05: /aktuelles/leuchtreklame-lichtspuren-fotografieren/ aus dem Vorrat veröffentlicht (Hauptkeyword: leuchtreklame fotografieren, Foto: Unternehmenfsotos auch bei Nacht.jpg)
