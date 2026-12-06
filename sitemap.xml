@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -333,6 +333,12 @@
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/leuchtreklame-lichtspuren-fotografieren/</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/ugc-content-creation/</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

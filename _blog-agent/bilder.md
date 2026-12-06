@@ -32,3 +32,4 @@
 - 2026-11-28 fuertestrand-2.jpg -> /aktuelles/strand-daemmerung-nasser-sand/
 - 2026-11-30 Produkftoto1.jpg -> /aktuelles/blumen-laden-fotografieren/
 - 2026-12-05 Unternehmenfsotos auch bei Nacht.jpg -> /aktuelles/leuchtreklame-lichtspuren-fotografieren/
+- 2026-12-06 Website-Bild alt-strand-poster-hq.webp -> /aktuelles/ugc-content-creation/

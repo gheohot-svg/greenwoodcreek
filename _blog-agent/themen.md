@@ -50,3 +50,4 @@
 - [x] 2026-11-28 /aktuelles/strand-daemmerung-nasser-sand/ Strand nach Sonnenuntergang fotografieren: Nasser Sand als Spiegel (aus Foto)
 - [x] 2026-11-30 /aktuelles/blumen-laden-fotografieren/ Blumen im Laden fotografieren: Fotos für Website und Social Media (aus Foto)
 - [x] 2026-12-05 /aktuelles/leuchtreklame-lichtspuren-fotografieren/ Leuchtreklame fotografieren: Neon, Lichtspuren und 4 Sekunden (aus Foto)
+- [x] 2026-12-06 /aktuelles/ugc-content-creation/ UGC Content Creation: Was es ist und wie Marken es nutzen
