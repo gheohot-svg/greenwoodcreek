@@ -42,3 +42,4 @@
 - 2026-12-05: Vorrat 14-weissabgleich-nacht-warm-neutral angelegt. Neues Foto lag als 'fuertestrand.jpg' im Ordner (Name schon in bilder.md vergeben, anderes Bild) und wurde auf dem Mac in 'Gasse-Wimpel-neutral_2026-12-05.jpg' umbenannt, damit beim Verschieben nichts überschrieben wird.
 - 2026-12-06: /aktuelles/ugc-content-creation/ auf Jans Wunsch geschrieben (Hauptkeyword: ugc content creation). Blog-Fotos-Ordner leer, Website-Bild alt-strand-poster-hq.webp genutzt.
 - 2026-12-08: GitHub an den Live-Stand angeglichen (Ratgeber /aktuelles/imagefilm-laenge/, /aktuelles/verlobungsshooting-muenchen/, /aktuelles/outdoor-fotoshooting-muenchen/, neue Leistungsseiten, Sitemap, Suchindex). Diese drei Artikel haben kein JSON; nicht neu bauen, sondern im HTML bearbeiten.
+- 2026-12-08: /aktuelles/hochzeitsfotografen-heidelberg-6-optionen-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142948)
