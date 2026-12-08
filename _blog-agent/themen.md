@@ -51,3 +51,6 @@
 - [x] 2026-11-30 /aktuelles/blumen-laden-fotografieren/ Blumen im Laden fotografieren: Fotos für Website und Social Media (aus Foto)
 - [x] 2026-12-05 /aktuelles/leuchtreklame-lichtspuren-fotografieren/ Leuchtreklame fotografieren: Neon, Lichtspuren und 4 Sekunden (aus Foto)
 - [x] 2026-12-06 /aktuelles/ugc-content-creation/ UGC Content Creation: Was es ist und wie Marken es nutzen
+- [x] 2026-12-08 /aktuelles/imagefilm-laenge/ Wie lang sollte ein Imagefilm sein? Richtwerte für Website, Social Media und Messe (Ratgeber-Ausbau, direkt live)
+- [x] 2026-12-08 /aktuelles/verlobungsshooting-muenchen/ Verlobungsshooting in München: Ideen, Orte und Ablauf (Ratgeber-Ausbau, direkt live)
+- [x] 2026-12-08 /aktuelles/outdoor-fotoshooting-muenchen/ Outdoor-Fotoshooting in München: Orte, Licht und Tipps (Ratgeber-Ausbau, direkt live)

@@ -169,3 +169,55 @@ a:hover {
   content: "! " / "";
   font-weight: 700;
 }
+
+/* ---- Third accent: moss green --------------------------------------------
+   Red stays the action colour (buttons, links, focus, stars).
+   Moss carries the information layer: eyebrows, dates, meta lines,
+   numbered steps, caption rules and success states.
+   #6f8763 on #000 ≈ 5.3:1, #86a078 on #000 ≈ 7.3:1 (WCAG AA for small text).
+   -------------------------------------------------------------------------- */
+:root {
+  --alt-moss: #6f8763;        /* lines, bars, small fills */
+  --alt-moss-light: #86a078;  /* text */
+  --gwc-moss: var(--alt-moss-light);
+}
+
+/* Eyebrows / kickers */
+.tagline-8,
+.gwc-news-kicker,
+.gwc-blog-kicker {
+  color: var(--alt-moss-light);
+}
+.tagline-8::before,
+.gwc-news-kicker::before,
+.gwc-blog-kicker::before {
+  background: var(--alt-moss);
+}
+
+/* Dates and meta lines */
+.gwc-news-date,
+.gwc-post-meta {
+  color: var(--alt-moss-light);
+}
+
+/* Numbered steps on the service pages (html prefix: gwc-apple.css loads later) */
+html .gwc-svc-steps li::before {
+  color: var(--alt-moss-light);
+}
+
+/* Caption rules in galleries and featured images */
+.gwc-gallery-item figcaption {
+  border-left-color: var(--alt-moss);
+}
+.gwc-post-feature figcaption::before {
+  background: var(--alt-moss);
+}
+
+/* Success states (contact form, thank-you box) */
+.gwc-status.is-success,
+.gwc-thanks-icon {
+  color: var(--alt-moss-light);
+}
+.gwc-thanks {
+  border-color: var(--alt-moss);
+}

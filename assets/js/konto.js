@@ -60,8 +60,31 @@
     if (weiter) { location.href = weiter; return; }
     $("k-name").textContent = me.name;
     $("k-mail").textContent = me.email;
+    zeigeBereich(null);
     show("k-ein");
   }
+
+  var BEREICHE = {
+    fotos: ["Meine Fotos", "Noch keine Fotos. Sobald Ihre Bilder fertig sind, finden Sie sie hier zum Ansehen und Herunterladen.", false],
+    videos: ["Meine Videos", "Noch keine Videos. Sobald Ihr Film fertig ist, finden Sie ihn hier zum Ansehen und Herunterladen.", false],
+    website: ["Meine Website", "Hier erscheinen künftig Stand und Zugang zu Ihrer Website. Aktuell ist noch keine Website mit Ihrem Konto verknüpft.", false],
+    buchungen: ["Meine Buchungen", "Noch keine Buchungen. Wählen Sie ein Paket, dann erscheint Ihre Bestellung hier.", true]
+  };
+  function zeigeBereich(key) {
+    var b = key && BEREICHE[key];
+    $("k-start").hidden = !!b;
+    $("k-bereich").hidden = !b;
+    document.querySelector(".gwc-k-wrap").classList.toggle("gwc-k-wide", true);
+    if (!b) return;
+    $("k-b-titel").textContent = b[0];
+    $("k-b-text").textContent = b[1];
+    $("k-b-link").hidden = !b[2];
+    $("k-b-titel").scrollIntoView({ block: "nearest" });
+  }
+  document.querySelectorAll(".gwc-k-tile").forEach(function (t) {
+    t.addEventListener("click", function () { zeigeBereich(t.getAttribute("data-bereich")); });
+  });
+  $("k-zurueck").addEventListener("click", function () { zeigeBereich(null); });
 
   function loadMe() {
     return api("ich", "GET").then(function (res) {

@@ -44,3 +44,6 @@
 .gwc-guarantee-us{flex:0 0 34%;display:flex;align-items:center;justify-content:center;background:var(--alt-accent,#a5220f);color:#f1ece6}
 .gwc-guarantee-market{flex:1;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(90deg,rgba(241,236,230,.16) 0 10px,rgba(241,236,230,.08) 10px 20px);color:rgba(241,236,230,.7)}
 @media (max-width:767px){.gwc-guarantee{padding:24px 20px 22px}.gwc-guarantee-scale{font-size:.62rem}.gwc-guarantee-us{flex-basis:44%}}
+
+/* Galerie-Artikel (ohne Textblock): kein 2-Spalten-Raster der Uebersicht, sonst verrutscht das Titelbild */
+.gwc-blog-list .gwc-blog-inner:has(> article.gwc-post:not(.gwc-card)){display:block;grid-template-columns:none}
