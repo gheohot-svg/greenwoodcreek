@@ -4,6 +4,8 @@
   var SOURCES = [
     "/assets/data/bewertungen.json?v=2026-11-12"
   ];
+  var GOOGLE = "/assets/data/google-bewertungen.json";
+  var G_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
 
   function stars(n) {
     var full = Math.max(0, Math.min(5, parseInt(n, 10) || 0));
@@ -35,6 +37,54 @@
     });
   }
 
+  function nameKey(n) {
+    return (n || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]/g, "");
+  }
+
+  function loadGoogle() {
+    if (!document.querySelector("[data-gwc-google]")) return Promise.resolve(null);
+    return fetch(GOOGLE, { headers: { Accept: "application/json" }, cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+  }
+
+  // Google-Rezensionen in die eigene Liste einfügen: gleiche Person = ein Eintrag mit Google-Hinweis
+  function mergeGoogle(items, g) {
+    if (!g || !g.bewertungen) return items;
+    var out = items.map(function (b) { return Object.assign({}, b); });
+    var byName = {};
+    out.forEach(function (b) { byName[nameKey(b.name)] = b; });
+    g.bewertungen.forEach(function (gb) {
+      var hit = byName[nameKey(gb.name)];
+      if (hit) {
+        hit.google = true;
+        if (!hit.text && gb.text) hit.text = gb.text;
+      } else if (gb.text) {
+        out.push({ name: gb.name, sterne: gb.sterne, datum: gb.datum, text: gb.text, google: true });
+      }
+    });
+    return out.sort(function (a, b) { return (b.datum || "").localeCompare(a.datum || ""); });
+  }
+
+  function renderGoogle(g) {
+    var els = document.querySelectorAll("[data-gwc-google-summary]");
+    if (!els.length || !g || !(g.anzahl > 0)) return;
+    var avg = (Math.round((Number(g.schnitt) || 0) * 10) / 10).toFixed(1).replace(".", ",");
+    var label = g.anzahl === 1 ? "1 Rezension" : g.anzahl + " Rezensionen";
+    els.forEach(function (el) {
+      if (g.profil) el.href = g.profil;
+      el.innerHTML = '<span class="gwc-bw-g">' + G_ICON + '</span>' +
+        '<span class="gwc-bw-chip-body"><span class="gwc-bw-chip-label">Google</span>' +
+        '<span class="gwc-bw-chip-score"><strong>' + avg + '</strong> <span class="gwc-bw-chip-stars" aria-hidden="true">' + stars(Math.round(g.schnitt)) + '</span></span>' +
+        '<span class="gwc-bw-chip-count">' + label + '</span></span>';
+      el.setAttribute("aria-label", "Google: durchschnittlich " + avg + " von 5 Sternen aus " + label);
+      el.hidden = false;
+    });
+    document.querySelectorAll("[data-gwc-google-write]").forEach(function (a) {
+      if (g.bewerten) { a.href = g.bewerten; a.hidden = false; }
+    });
+  }
+
   function renderSummary(items) {
     var els = document.querySelectorAll("[data-gwc-bw-summary]");
     if (!els.length || !items.length) return;
@@ -43,7 +93,14 @@
     var avg = (Math.round((sum / items.length) * 10) / 10).toFixed(1).replace(".", ",");
     var label = items.length === 1 ? "1 Bewertung" : items.length + " Bewertungen";
     els.forEach(function (el) {
-      el.textContent = "★ " + avg + " von 5 · " + label;
+      if (el.hasAttribute("data-gwc-bw-chip")) {
+        el.innerHTML = '<span class="gwc-bw-g gwc-bw-g--site" aria-hidden="true">GWC</span>' +
+          '<span class="gwc-bw-chip-body"><span class="gwc-bw-chip-label">Website</span>' +
+          '<span class="gwc-bw-chip-score"><strong>' + avg + '</strong> <span class="gwc-bw-chip-stars" aria-hidden="true">★★★★★</span></span>' +
+          '<span class="gwc-bw-chip-count">' + label + '</span></span>';
+      } else {
+        el.textContent = "★ " + avg + " von 5 · " + label;
+      }
       el.setAttribute("aria-label", "Durchschnittlich " + avg + " von 5 Sternen aus " + label);
       el.hidden = false;
     });
@@ -78,7 +135,20 @@
       m.className = "gwc-bw-meta";
       m.textContent = (b.name || "") + (b.datum ? ", " + formatDate(b.datum) : "");
 
-      li.appendChild(s);
+      if (b.google) {
+        li.className += " gwc-bw-item--google";
+        var top = document.createElement("div");
+        top.className = "gwc-bw-top";
+        var badge = document.createElement("span");
+        badge.className = "gwc-bw-src";
+        badge.innerHTML = '<span class="gwc-bw-g">' + G_ICON + '</span>Google';
+        badge.title = "Auch als Google-Rezension veröffentlicht";
+        top.appendChild(s);
+        top.appendChild(badge);
+        li.appendChild(top);
+      } else {
+        li.appendChild(s);
+      }
       li.appendChild(t);
       li.appendChild(m);
       list.appendChild(li);
@@ -86,9 +156,11 @@
   }
 
   function refresh() {
-    return loadAll().then(function (items) {
-      renderList(items);
+    return Promise.all([loadAll(), loadGoogle()]).then(function (r) {
+      var items = r[0], g = r[1];
+      renderList(mergeGoogle(items, g));
       renderSummary(items);
+      renderGoogle(g);
     });
   }
 

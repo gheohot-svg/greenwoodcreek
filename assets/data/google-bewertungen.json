@@ -1,0 +1,28 @@
+{
+  "hinweis": "Google-Rezensionen von GREENWOODCREEK (Unternehmensprofil). Von Hand gepflegt: neue Rezension hier eintragen und anzahl/schnitt anpassen. text darf leer sein (nur Sterne).",
+  "stand": "2026-12-09",
+  "schnitt": 5.0,
+  "anzahl": 3,
+  "profil": "https://www.google.com/maps/place/?q=place_id:ChIJPTE8_d7HbwIRqRloMZwMzG4",
+  "bewerten": "https://g.page/r/CakZaDGcDMxuEBl/review",
+  "bewertungen": [
+    {
+      "name": "Kenan Karadeniz",
+      "sterne": 5,
+      "datum": "2026-12-09",
+      "text": "Top Arbeit. Kreative Ideen, eine Auge fürs Detail und eine sehr angenehme Zusammenarbeit mit Jan. Das Produkt kommt super an. Vielen Dank an GreenWoodCreek!"
+    },
+    {
+      "name": "David Zöller",
+      "sterne": 5,
+      "datum": "2026-12-09",
+      "text": ""
+    },
+    {
+      "name": "Szófia Öskü",
+      "sterne": 5,
+      "datum": "2026-12-08",
+      "text": ""
+    }
+  ]
+}
