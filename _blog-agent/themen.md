@@ -55,3 +55,4 @@
 - [x] 2026-12-08 /aktuelles/verlobungsshooting-muenchen/ Verlobungsshooting in München: Ideen, Orte und Ablauf (Ratgeber-Ausbau, direkt live)
 - [x] 2026-12-08 /aktuelles/outdoor-fotoshooting-muenchen/ Outdoor-Fotoshooting in München: Orte, Licht und Tipps (Ratgeber-Ausbau, direkt live)
 - [x] 2026-12-08 /aktuelles/hochzeitsfotografen-heidelberg-6-optionen-im-vergleich/ Hochzeitsfotografen Heidelberg: 6 Optionen im Vergleich (Distribb: Hochzeitsfotograf Heidelberg)
+- [x] 2026-12-09 /aktuelles/messefotograf-muenchen/ Messefotograf München: Planung, Regeln, Ablauf (Distribb)
