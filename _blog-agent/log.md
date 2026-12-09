@@ -44,3 +44,4 @@
 - 2026-12-08: GitHub an den Live-Stand angeglichen (Ratgeber /aktuelles/imagefilm-laenge/, /aktuelles/verlobungsshooting-muenchen/, /aktuelles/outdoor-fotoshooting-muenchen/, neue Leistungsseiten, Sitemap, Suchindex). Diese drei Artikel haben kein JSON; nicht neu bauen, sondern im HTML bearbeiten.
 - 2026-12-08: /aktuelles/hochzeitsfotografen-heidelberg-6-optionen-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142948)
 - 2026-12-09: /aktuelles/messefotograf-muenchen/ von Distribb veröffentlicht (Artikel-ID 142952)
+- 2026-12-09: /aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142949)
