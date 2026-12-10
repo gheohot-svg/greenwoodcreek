@@ -45,3 +45,4 @@
 - 2026-12-08: /aktuelles/hochzeitsfotografen-heidelberg-6-optionen-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142948)
 - 2026-12-09: /aktuelles/messefotograf-muenchen/ von Distribb veröffentlicht (Artikel-ID 142952)
 - 2026-12-09: /aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142949)
+- 2026-12-10: /aktuelles/was-kostet-eine-website/ von Distribb veröffentlicht (Artikel-ID 142953)

@@ -57,3 +57,4 @@
 - [x] 2026-12-08 /aktuelles/hochzeitsfotografen-heidelberg-6-optionen-im-vergleich/ Hochzeitsfotografen Heidelberg: 6 Optionen im Vergleich (Distribb: Hochzeitsfotograf Heidelberg)
 - [x] 2026-12-09 /aktuelles/messefotograf-muenchen/ Messefotograf München: Planung, Regeln, Ablauf (Distribb)
 - [x] 2026-12-09 /aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/ Webdesign in Heidelberg: 5 Anbieter im Vergleich (Distribb)
+- [x] 2026-12-10 /aktuelles/was-kostet-eine-website/ Was kostet eine Website? Preise und Kostentreiber (Distribb)
