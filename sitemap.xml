@@ -397,12 +397,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://greenwoodcreek.de/aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://greenwoodcreek.de/aktuelles/was-kostet-eine-website/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
@@ -410,6 +404,12 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/messefotograf-muenchen/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
