@@ -1,11 +1,17 @@
 {
   "hinweis": "Google-Rezensionen von GREENWOODCREEK (Unternehmensprofil). Von Hand gepflegt: neue Rezension hier eintragen und anzahl/schnitt anpassen. text darf leer sein (nur Sterne).",
-  "stand": "2026-12-09",
+  "stand": "2026-12-11",
   "schnitt": 5.0,
-  "anzahl": 3,
+  "anzahl": 4,
   "profil": "https://www.google.com/maps/place/?q=place_id:ChIJPTE8_d7HbwIRqRloMZwMzG4",
   "bewerten": "https://g.page/r/CakZaDGcDMxuEBl/review",
   "bewertungen": [
+    {
+      "name": "Justus Ortner",
+      "sterne": 5,
+      "datum": "2026-12-10",
+      "text": "Haben mehrere Videos für content auf social media und ein musikvideo zusammen aufgenommen! Klare empfehlung, super professionell, warmherzig und offen! Hat alles nach meinen Wünschen umgesetzt. Darüber hinaus auch top preis-leistungs-Verhältnis🙏"
+    },
     {
       "name": "Kenan Karadeniz",
       "sterne": 5,
@@ -22,7 +28,7 @@
       "name": "Szófia Öskü",
       "sterne": 5,
       "datum": "2026-12-08",
-      "text": ""
+      "text": "Ich habe schon mehrmals sein Service genommen. Einmal spontan für ein Geburtstagsevent an der Isar und auch schon für private Fotoshootings. Er ist sehr freundlich, kommt man mit ihm gut klar, weißt er wie man mit Menschen umgeht. Er gibt viele Tipps für Posen, wegen Belichtung und Hintergrund. Man muss einfach da sein und er leitet das Restliche."
     }
   ]
 }
