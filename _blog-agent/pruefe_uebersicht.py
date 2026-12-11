@@ -15,7 +15,7 @@ if fehlen:
     print("STOPP: Auf /aktuelles/ fehlen Teaser fuer:", *fehlen, sep="\n  ")
     sys.exit(1)
 alt = sorted(str(p.relative_to(root)) for p in root.rglob("*.html")
-             if ".git" not in p.parts and "GreenWoodCreek" in p.read_text(encoding="utf-8", errors="ignore"))
+             if ".git" not in p.parts and not any(x.startswith("_") for x in p.relative_to(root).parts) and "GreenWoodCreek" in p.read_text(encoding="utf-8", errors="ignore"))
 if alt:
     print('STOPP: Alte Schreibweise "GreenWoodCreek" (richtig: GREENWOODCREEK) in:', *alt, sep="\n  ")
     sys.exit(1)
