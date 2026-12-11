@@ -59,3 +59,4 @@
 - [x] 2026-12-09 /aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/ Webdesign in Heidelberg: 5 Anbieter im Vergleich (Distribb)
 - [x] 2026-12-10 /aktuelles/was-kostet-eine-website/ Was kostet eine Website? Preise und Kostentreiber (Distribb)
 - [x] 2026-12-10 /aktuelles/preise-fuer-eventfotografen-was-kostet-ein-fotograf/ Preise für Eventfotografen: Was kostet ein Fotograf? (Distribb: Eventfotograf Preise)
+- [x] 2026-12-11 /aktuelles/social-media-agenturen-in-mannheim-5-anbieterprofile/ Social-Media-Agenturen in Mannheim: 5 Anbieterprofile (Distribb: Social Media Agentur Mannheim)

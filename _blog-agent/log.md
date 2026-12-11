@@ -47,3 +47,4 @@
 - 2026-12-09: /aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/ von Distribb veröffentlicht (Artikel-ID 142949)
 - 2026-12-10: /aktuelles/was-kostet-eine-website/ von Distribb veröffentlicht (Artikel-ID 142953)
 - 2026-12-10: /aktuelles/preise-fuer-eventfotografen-was-kostet-ein-fotograf/ von Distribb veröffentlicht (Artikel-ID 142950)
+- 2026-12-11: /aktuelles/social-media-agenturen-in-mannheim-5-anbieterprofile/ von Distribb veröffentlicht (Artikel-ID 142951)
