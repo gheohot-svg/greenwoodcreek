@@ -1,6 +1,8 @@
 /* GREENWOODCREEK – consent banner; loads Google Tag Manager only after opt-in (§ 25 TDDDG) */
 (function () {
   var GTM_ID = "GTM-W62DWQW5";
+  var ADS_ID = "AW-18625999970"; // Google Ads conversion tracking, loaded only after opt-in
+  var ADS_LABEL = "YVzXCI3IusodEOLoyLFF"; // conversion action "Kontaktformular gesendet"
   var KEY = "gwc-consent";
   var MAX_AGE = 180 * 24 * 60 * 60 * 1000; // ask again after six months
   var loaded = false;
@@ -17,15 +19,19 @@
     try { localStorage.setItem(KEY, JSON.stringify({ s: state, t: Date.now() })); } catch (e) {}
   }
 
+  // gtag.js only understands `arguments` objects pushed onto the dataLayer
+  function gtag() {
+    (window.dataLayer = window.dataLayer || []).push(arguments);
+  }
+
   function loadGtm() {
     if (loaded) return;
     loaded = true;
     var dl = (window.dataLayer = window.dataLayer || []);
-    function gtag() { dl.push(arguments); }
     gtag("consent", "default", {
       analytics_storage: "granted",
-      ad_storage: "denied",
-      ad_user_data: "denied",
+      ad_storage: "granted",     // conversion measurement for Google Ads
+      ad_user_data: "granted",
       ad_personalization: "denied"
     });
     gtag("js", new Date());
@@ -34,14 +40,27 @@
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_ID;
     document.head.appendChild(s);
+
+    // Google tag for Google Ads (gtag.js); runs only after opt-in
+    gtag("config", ADS_ID);
+    var a = document.createElement("script");
+    a.async = true;
+    a.src = "https://www.googletagmanager.com/gtag/js?id=" + ADS_ID;
+    document.head.appendChild(a);
   }
+
+  // Called by contact-form.js after a successful submit; does nothing without opt-in
+  window.gwcAdsConversion = function () {
+    if (!loaded) return;
+    gtag("event", "conversion", { send_to: ADS_ID + "/" + ADS_LABEL });
+  };
 
   function dropGaCookies() {
     var parts = location.hostname.split(".");
     var domain = parts.slice(-2).join(".");
     document.cookie.split(";").forEach(function (c) {
       var name = c.split("=")[0].trim();
-      if (name.indexOf("_ga") !== 0) return;
+      if (name.indexOf("_ga") !== 0 && name.indexOf("_gcl") !== 0) return;
       var gone = name + "=; Max-Age=0; path=/";
       document.cookie = gone;
       document.cookie = gone + "; domain=." + domain;
@@ -79,8 +98,9 @@
     box.setAttribute("role", "dialog");
     box.setAttribute("aria-label", "Cookie-Einstellungen");
     box.innerHTML =
-      "<p>Dürfen wir Google Analytics (über den Google Tag Manager) einsetzen? Dabei werden Cookies gesetzt " +
-      "und Daten an Google übertragen. Die Website funktioniert auch ohne. " +
+      "<p>Dürfen wir Google Analytics und die Google-Ads-Erfolgsmessung (über den Google Tag Manager) einsetzen? " +
+      "Dabei werden Cookies gesetzt und Daten an Google übertragen, damit wir sehen, welche Anzeigen zu Anfragen führen. " +
+      "Die Website funktioniert auch ohne. " +
       "<a href='/datenschutz/#google'>Datenschutz</a> · <a href='/impressum/'>Impressum</a></p>" +
       "<div class='gwc-consent-row'><button type='button' data-c='no'>Ablehnen</button>" +
       "<button type='button' data-c='yes'>Akzeptieren</button></div>";

@@ -80,6 +80,7 @@
           if (response.ok) {
             status.textContent = "";
             sendAutoReply(form);
+            if (window.gwcAdsConversion) window.gwcAdsConversion();
             form.reset();
             showThanks(form);
           } else {
