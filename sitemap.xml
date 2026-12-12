@@ -403,30 +403,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://greenwoodcreek.de/aktuelles/preise-fuer-eventfotografen-was-kostet-ein-fotograf/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://greenwoodcreek.de/aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://greenwoodcreek.de/aktuelles/messefotograf-muenchen/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://greenwoodcreek.de/aktuelles/was-kostet-eine-website/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://greenwoodcreek.de/aktuelles/auto-bei-nacht-fotografieren/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
@@ -441,6 +417,30 @@
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/filmproduktion-mannheim/</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/webdesign-in-heidelberg-5-anbieter-im-vergleich/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/preise-fuer-eventfotografen-was-kostet-ein-fotograf/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/messefotograf-muenchen/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/was-kostet-eine-website/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
