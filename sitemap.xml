@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,12 @@
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/was-kostet-eine-website/</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/produktfotografie-mannheim/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

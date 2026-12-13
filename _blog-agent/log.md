@@ -49,3 +49,4 @@
 - 2026-12-10: /aktuelles/preise-fuer-eventfotografen-was-kostet-ein-fotograf/ von Distribb veröffentlicht (Artikel-ID 142950)
 - 2026-12-11: /aktuelles/social-media-agenturen-in-mannheim-5-anbieterprofile/ von Distribb veröffentlicht (Artikel-ID 142951)
 - 2026-12-12: /aktuelles/filmproduktion-mannheim/ von Distribb veröffentlicht (Artikel-ID 142954)
+- 2026-12-13: /aktuelles/produktfotografie-mannheim/ von Distribb veröffentlicht (Artikel-ID 142955)
