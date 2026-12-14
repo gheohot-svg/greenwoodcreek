@@ -284,10 +284,13 @@
       // painted directly (crisp) instead of as a separate GPU layer
       if (out > 0) {
         set(hero, "opacity", 1 - out);
+        // a faded-out hero must not keep a clickable button behind
+        set(hero, "visibility", out > 0.9 ? "hidden" : "");
         set(hero, "transform", "translateY(" + lerp(0, L.h * 0.08, out) + "px) scale(" + lerp(1, 1.5, out) + ")");
         set(hero, "filter", TEXT_BLUR ? "blur(" + lerp(0, 12, out).toFixed(2) + "px)" : "");
       } else {
         set(hero, "opacity", "");
+        set(hero, "visibility", "");
         set(hero, "transform", "");
         set(hero, "filter", "");
       }

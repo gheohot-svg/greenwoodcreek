@@ -59,3 +59,7 @@
   .gwc-check { padding-left: 20px; padding-right: 20px; }
   .gwc-check-form .gwc-submit { justify-self: stretch; }
 }
+
+/* The clips of the scroll scene sit above the hero, even at opacity 0: let clicks pass through */
+.alt-stage .alt-clip,
+.alt-stage .alt-clip * { pointer-events: none; }
