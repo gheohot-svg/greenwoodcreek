@@ -57,7 +57,7 @@
 .gwc-check-request h3 { margin: 0; font-size: 1.5rem; }
 .gwc-check-request > p { margin: 8px 0 24px; color: var(--alt-text-muted); }
 .gwc-check-request .gwc-form { max-width: none; }
-.gwc-check-request textarea { min-height: 280px; }
+.gwc-check-request textarea { min-height: 400px; }
 
 .gwc-check-teaser { margin: 20px 0 0; }
 .gwc-check-teaser a { text-decoration: underline; text-underline-offset: 4px; }
@@ -66,3 +66,4 @@
   .gwc-check { padding-left: 20px; padding-right: 20px; }
   .gwc-check-search .gwc-submit { width: 100%; }
 }
+.gwc-check-result:focus { outline: none; }
