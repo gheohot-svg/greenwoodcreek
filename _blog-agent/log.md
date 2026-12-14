@@ -50,3 +50,4 @@
 - 2026-12-11: /aktuelles/social-media-agenturen-in-mannheim-5-anbieterprofile/ von Distribb veröffentlicht (Artikel-ID 142951)
 - 2026-12-12: /aktuelles/filmproduktion-mannheim/ von Distribb veröffentlicht (Artikel-ID 142954)
 - 2026-12-13: /aktuelles/produktfotografie-mannheim/ von Distribb veröffentlicht (Artikel-ID 142955)
+- 2026-12-14: /aktuelles/social-media-betreuung-kosten/ von Distribb veröffentlicht (Artikel-ID 142956)
