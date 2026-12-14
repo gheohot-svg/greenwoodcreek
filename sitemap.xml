@@ -331,12 +331,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://greenwoodcreek.de/aktuelles/imagefilm-kosten/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://greenwoodcreek.de/aktuelles/strand-daemmerung-nasser-sand/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
@@ -452,6 +446,12 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/posing-tipps-fotoshooting/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/imagefilm-kosten/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
