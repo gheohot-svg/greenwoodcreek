@@ -1,110 +1,61 @@
-/* Website-Check: asks /api/website-check and prefills the request form. */
+/* Website-Check: sends domain and e-mail; the result follows by mail. */
 (function () {
   "use strict";
 
-  function el(tag, className, text) {
-    var node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text) node.textContent = text;
-    return node;
-  }
-
   function init() {
-    var root = document.getElementById("website-check");
-    if (!root) return;
-    var search = root.querySelector(".gwc-check-search");
-    var input = search.querySelector("input");
-    var button = search.querySelector("button");
-    var status = root.querySelector(".gwc-check-status");
-    var result = root.querySelector(".gwc-check-result");
-    var request = root.querySelector(".gwc-check-request");
+    var form = document.querySelector(".gwc-check-form");
+    if (!form) return;
+    var button = form.querySelector(".gwc-submit");
+    var status = form.querySelector(".gwc-check-status");
+    var done = document.querySelector(".gwc-check-done");
 
-    // The page height changes, so scroll-driven sections below must be re-measured.
-    function refresh() {
-      if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    function value(name) {
+      return form.querySelector('[name="' + name + '"]').value.trim();
     }
 
-    function show(data) {
-      result.setAttribute("data-level", data.level);
-      result.querySelector(".gwc-check-score strong").textContent = data.score;
-      result.querySelector(".gwc-check-verdict h3").textContent = data.headline;
-      result.querySelector(".gwc-check-verdict p").textContent =
-        data.domain + (data.limited ? " · Inhalte konnten nur teilweise automatisch geprüft werden." : "");
-      var summary = result.querySelector(".gwc-check-summary");
-      summary.textContent = data.summary || "";
-      summary.hidden = !data.summary;
-
-      var list = result.querySelector(".gwc-check-list");
-      list.textContent = "";
-      data.findings.forEach(function (finding) {
-        var item = el("li", "gwc-check-item");
-        item.setAttribute("data-severity", finding.severity);
-        item.appendChild(el("strong", "", finding.title));
-        item.appendChild(el("p", "", finding.detail));
-        list.appendChild(item);
-      });
-
-      var good = result.querySelector(".gwc-check-good");
-      good.textContent = data.good.length ? "Das passt schon: " + data.good.join(" · ") : "";
-
-      var form = request.querySelector("form");
-      var thanks = request.querySelector(".gwc-thanks");
-      if (thanks) thanks.hidden = true;
-      form.hidden = false;
-      form.querySelector('[name="message"]').value = data.message;
-      form.querySelector('[name="website"]').value = data.domain;
-      form.querySelector('[name="_subject"]').value = "Website-Check: " + data.domain + " (" + data.score + "/100)";
-      form.querySelector(".gwc-status").textContent = "";
-
-      result.hidden = false;
-      refresh();
-      result.setAttribute("tabindex", "-1");
-      result.focus({ preventScroll: true });
-      if (window.gwcLenis) window.gwcLenis.scrollTo(result, { offset: -110 });
-      else result.scrollIntoView({ block: "start" });
+    function fail(message) {
+      status.textContent = message;
+      status.classList.add("is-error");
     }
 
-    search.addEventListener("submit", function (event) {
+    form.addEventListener("submit", function (event) {
       event.preventDefault();
-      var domain = input.value.trim();
-      if (!domain) return;
+      status.textContent = "";
+      status.classList.remove("is-error");
+      var data = { domain: value("domain"), email: value("email"), name: value("name"), _gotcha: value("_gotcha") };
+      if (!data.domain) return fail("Bitte geben Sie Ihre Domain ein.");
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) return fail("Bitte geben Sie eine gültige E-Mail-Adresse ein.");
+
       button.disabled = true;
-      result.hidden = true;
-      status.className = "gwc-check-status";
-      status.textContent = "Ihre Website wird geprüft, das dauert bis zu 30 Sekunden …";
-
-      var controller = window.AbortController ? new AbortController() : null;
-      var timer = setTimeout(function () { if (controller) controller.abort(); }, 60000);
-
+      status.textContent = "Wird gesendet …";
       fetch("/api/website-check", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ domain: domain }),
-        signal: controller ? controller.signal : undefined,
+        body: JSON.stringify(data),
       })
         .then(function (response) {
-          return response.json().then(function (data) {
+          return response.json().then(function (body) {
             if (!response.ok) {
-              var error = new Error(data.error);
+              var error = new Error(body.error);
               error.visible = true;
               throw error;
             }
-            return data;
           });
         })
-        .then(function (data) {
-          status.textContent = "";
-          show(data);
+        .then(function () {
+          if (window.gwcAdsConversion) window.gwcAdsConversion();
+          done.querySelector(".gwc-check-done-domain").textContent = data.domain;
+          done.querySelector(".gwc-check-done-email").textContent = data.email;
+          form.hidden = true;
+          done.hidden = false;
+          done.focus();
+          if (window.ScrollTrigger) window.ScrollTrigger.refresh();
         })
         .catch(function (error) {
-          status.textContent = error.visible
-            ? error.message
-            : "Die Prüfung hat nicht geklappt. Schreiben Sie uns gern an kontakt@greenwoodcreek.de";
-          status.classList.add("is-error");
-          refresh();
+          status.textContent = "";
+          fail(error.visible ? error.message : "Das hat nicht geklappt. Schreiben Sie uns gern an kontakt@greenwoodcreek.de");
         })
         .finally(function () {
-          clearTimeout(timer);
           button.disabled = false;
         });
     });
