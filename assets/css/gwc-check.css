@@ -63,3 +63,21 @@
 /* The clips of the scroll scene sit above the hero, even at opacity 0: let clicks pass through */
 .alt-stage .alt-clip,
 .alt-stage .alt-clip * { pointer-events: none; }
+
+/* Website-Check: Foto im Header (Fuerteventura) */
+.gwc-blog-hero.gwc-hero--photo { isolation: isolate; overflow: hidden; margin-top: -104px; padding-top: 232px; }
+.gwc-hero--photo .gwc-blog-inner { position: relative; }
+.gwc-hero-photo {
+  position: absolute; inset: 0; z-index: -2;
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%;
+}
+.gwc-blog-hero.gwc-hero--photo::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, .45) 0%, rgba(0, 0, 0, 0) 60%),
+    linear-gradient(180deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .1) 40%, rgba(0, 0, 0, .45) 100%);
+}
+.gwc-hero--photo .gwc-blog-title, .gwc-hero--photo .gwc-crumbs, .gwc-hero--photo .gwc-blog-kicker { text-shadow: 0 1px 18px rgba(0, 0, 0, .5); }
+@media (max-width: 600px) {
+  .gwc-hero-photo { object-position: 42% 50%; }
+}
