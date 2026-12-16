@@ -52,3 +52,4 @@
 - 2026-12-13: /aktuelles/produktfotografie-mannheim/ von Distribb veröffentlicht (Artikel-ID 142955)
 - 2026-12-14: /aktuelles/social-media-betreuung-kosten/ von Distribb veröffentlicht (Artikel-ID 142956)
 - 2026-12-15: /aktuelles/hochzeitsvideo-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142957)
+- 2026-12-16: /aktuelles/eventfotograf-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142958)

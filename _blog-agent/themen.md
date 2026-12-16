@@ -64,3 +64,4 @@
 - [x] 2026-12-13 /aktuelles/produktfotografie-mannheim/ Produktfotografie Mannheim: Ablauf, Stile, Preise (Distribb)
 - [x] 2026-12-14 /aktuelles/social-media-betreuung-kosten/ Social Media Betreuung: Kosten und Leistungen (Distribb)
 - [x] 2026-12-15 /aktuelles/hochzeitsvideo-heidelberg/ Hochzeitsvideo Heidelberg: Formate, Ablauf, Preise (Distribb)
+- [x] 2026-12-16 /aktuelles/eventfotograf-heidelberg/ Eventfotograf Heidelberg: Planung, Ablauf, Kosten (Distribb)
