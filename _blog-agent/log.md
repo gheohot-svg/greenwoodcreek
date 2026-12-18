@@ -54,3 +54,4 @@
 - 2026-12-15: /aktuelles/hochzeitsvideo-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142957)
 - 2026-12-16: /aktuelles/eventfotograf-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142958)
 - 2026-12-17: /aktuelles/website-relaunch-checkliste/ von Distribb veröffentlicht (Artikel-ID 142959)
+- 2026-12-18: /aktuelles/recruitingfilm-muenchen/ von Distribb veröffentlicht (Artikel-ID 142960)

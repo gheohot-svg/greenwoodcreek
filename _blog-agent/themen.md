@@ -66,3 +66,4 @@
 - [x] 2026-12-15 /aktuelles/hochzeitsvideo-heidelberg/ Hochzeitsvideo Heidelberg: Formate, Ablauf, Preise (Distribb)
 - [x] 2026-12-16 /aktuelles/eventfotograf-heidelberg/ Eventfotograf Heidelberg: Planung, Ablauf, Kosten (Distribb)
 - [x] 2026-12-17 /aktuelles/website-relaunch-checkliste/ Website Relaunch Checkliste: 40 Punkte in 5 Phasen (Distribb)
+- [x] 2026-12-18 /aktuelles/recruitingfilm-muenchen/ Recruitingfilm München: Konzept, Dreh, Kosten (Distribb)
