@@ -68,3 +68,4 @@
 - [x] 2026-12-17 /aktuelles/website-relaunch-checkliste/ Website Relaunch Checkliste: 40 Punkte in 5 Phasen (Distribb)
 - [x] 2026-12-18 /aktuelles/recruitingfilm-muenchen/ Recruitingfilm München: Konzept, Dreh, Kosten (Distribb)
 - [x] 2026-12-19 /aktuelles/hochzeitsfotograf-mannheim/ Hochzeitsfotograf Mannheim: Planung, Orte, Pakete (Distribb)
+- [x] 2026-12-20 /aktuelles/instagram-reels-erstellen/ Instagram Reels erstellen: Anleitung für Unternehmen (Distribb)
