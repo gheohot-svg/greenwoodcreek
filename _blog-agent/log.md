@@ -57,3 +57,4 @@
 - 2026-12-18: /aktuelles/recruitingfilm-muenchen/ von Distribb veröffentlicht (Artikel-ID 142960)
 - 2026-12-19: /aktuelles/hochzeitsfotograf-mannheim/ von Distribb veröffentlicht (Artikel-ID 142961)
 - 2026-12-20: /aktuelles/instagram-reels-erstellen/ von Distribb veröffentlicht (Artikel-ID 142962)
+- 2026-12-21: /aktuelles/produktfotografie-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142963)
