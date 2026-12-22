@@ -184,3 +184,6 @@
   .gwc-price-card, .gwc-price-tab { transition: none; }
   .gwc-price-card:hover { transform: none; }
 }
+
+/* Private packages: "inkl. USt" on its own line, so all cards line up */
+#hochzeit-geburtstag .gwc-price-unit { flex-basis: 100%; }

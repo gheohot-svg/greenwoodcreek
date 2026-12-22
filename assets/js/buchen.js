@@ -169,7 +169,8 @@
     initCart();
     $("b-kat").textContent = kategorie;
     $("b-paket").textContent = paket;
-    $("b-preis").textContent = preis ? "Ihr Preis: " + preis + " · Bezahlung vor Ort" : "Bezahlung vor Ort";
+    var privat = kategorie === "Hochzeit & Geburtstag" && basePrice() !== null;
+    $("b-preis").textContent = preis ? "Ihr Preis: " + (privat ? eur(basePrice() * 1.19) + " inkl. USt" : preis) + " · Bezahlung vor Ort" : "Bezahlung vor Ort";
     document.title = paket + " buchen – GREENWOODCREEK";
     $("b-login-link").href = "/konto/?weiter=" + encodeURIComponent(location.pathname + location.search);
 

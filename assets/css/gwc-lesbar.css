@@ -1,0 +1,25 @@
+/* GREENWOODCREEK – readable copy on photos (Über uns, Leistungen) */
+
+/* Keyword line under the H1: ivory instead of red on top of a photo */
+.header-65-4 .gwc-h1-sub,
+.uber-uns-hero-text .gwc-h1-sub { color: rgba(241, 236, 230, .92); }
+.header-65-4 .visionen-werden-wirklichkeit-2,
+.header-65-4 .wir-verwandeln-deine-ideen-in-fesselnde-visuelle-geschichten-die-bleiben-2 { text-shadow: 0 1px 18px rgba(0, 0, 0, .55); }
+.header-65-4::after {
+  background: radial-gradient(90% 75% at 50% 50%, rgba(0, 0, 0, .68) 0%, rgba(0, 0, 0, .42) 70%, rgba(0, 0, 0, .34) 100%);
+}
+
+/* Über uns header: soft shade behind the copy */
+.uber-uns-hero-text {
+  background-image: radial-gradient(62% 70% at 50% 50%, rgba(0, 0, 0, .72) 0%, rgba(0, 0, 0, .46) 55%, rgba(0, 0, 0, .18) 100%) !important;
+}
+@media (max-width: 767px) {
+  .uber-uns-hero-text { background-image: linear-gradient(180deg, rgba(0, 0, 0, .15) 0%, rgba(0, 0, 0, .55) 45%, rgba(0, 0, 0, .55) 100%) !important; }
+}
+
+/* Surf photo: heading above the picture on wide screens too, like "Detail" */
+@media (min-width: 992px) {
+  .gwc-uu-surf > .column-10 { position: static; inset: auto; width: 100%; max-width: none; height: auto; margin: 0; transform: none; }
+  .gwc-uu-surf > .column-10 .heading-27 { width: 100%; max-width: none; margin: 0; color: #f1ece6; text-align: center; }
+  .gwc-uu-surf > .column-10 .heading-27 em { color: var(--alt-accent-light, #e4442a); }
+}
