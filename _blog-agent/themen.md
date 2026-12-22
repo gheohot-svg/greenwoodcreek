@@ -70,3 +70,4 @@
 - [x] 2026-12-19 /aktuelles/hochzeitsfotograf-mannheim/ Hochzeitsfotograf Mannheim: Planung, Orte, Pakete (Distribb)
 - [x] 2026-12-20 /aktuelles/instagram-reels-erstellen/ Instagram Reels erstellen: Anleitung für Unternehmen (Distribb)
 - [x] 2026-12-21 /aktuelles/produktfotografie-heidelberg/ Produktfotografie Heidelberg: Material, Licht, Preise (Distribb)
+- [x] 2026-12-22 /aktuelles/hochzeitsfilm-mannheim/ Hochzeitsfilm Mannheim: Story, Ton, Musik, Preise (Distribb)
