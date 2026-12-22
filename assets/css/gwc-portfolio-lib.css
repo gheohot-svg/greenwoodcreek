@@ -78,3 +78,65 @@
   .gwc-lib-item .gwc-pf-cap { font-size: .78rem !important; }
   .gwc-lib-section { padding-top: 56px; }
 }
+
+/* ---- Hero: the photo leads, short copy at the bottom left --------------- */
+.gwc-pf-about {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px clamp(32px, 5vw, 72px);
+  width: 100%;
+  max-width: 1040px;
+  margin: clamp(40px, 5vw, 72px) auto 0;
+  font-size: 1.06rem;
+  line-height: 1.6;
+  color: rgba(241, 236, 230, .78);
+}
+.gwc-pf-about p { margin: 0; }
+.gwc-pf-about p:last-child { grid-column: 1 / -1; }
+.gwc-pf-about a { color: var(--alt-text, #f1ece6); text-decoration-color: var(--alt-accent-light, #e4442a); text-underline-offset: 3px; }
+@media (max-width: 767px) { .gwc-pf-about { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 768px) {
+  /* The photo runs up behind the floating navbar */
+  body:has(.gwc-pf-hero) { padding-top: 0; }
+  .gwc-pf-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: stretch;
+    height: 100vh;
+    height: 100svh;
+    min-height: 600px;
+    padding-top: 120px;
+    padding-bottom: clamp(36px, 5vh, 64px);
+    overflow: hidden;
+  }
+  /* Taller than the hero: scroll-reveal.js drifts it by +/-4 % */
+  .gwc-pf-hero .gwc-hero-bg { inset: -6% 0 auto; height: 112%; object-position: 14% 30%; }
+  .gwc-pf-hero.portfolio-header-4-2::after {
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, .45) 0%, rgba(0, 0, 0, 0) 18%),
+      linear-gradient(180deg, rgba(0, 0, 0, 0) 42%, rgba(0, 0, 0, .55) 68%, rgba(0, 0, 0, .9) 100%);
+  }
+  .gwc-pf-hero .container-21,
+  .gwc-pf-hero .content-style-29,
+  .gwc-pf-hero .content-style-20 {
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1280px;
+    text-align: left;
+  }
+  .gwc-pf-hero .container-21 { margin: 0 auto; }
+  .gwc-pf-hero .heading-16,
+  .gwc-pf-hero .text-15 { margin-left: 0; margin-right: 0; text-align: left; }
+  .gwc-pf-hero .text-15 { color: rgba(241, 236, 230, .88); }
+  .gwc-pf-hero .tags { align-self: flex-start; justify-content: flex-start; margin-left: 0; }
+  .gwc-pf-hero .gwc-lib-nav { margin-top: 0; justify-content: flex-start; }
+}
+
+@media (max-width: 767px) {
+  /* Zoomed in, the crop shows the face instead of the knees */
+  .gwc-pf-hero.portfolio-header-4-2 > .gwc-hero-bg.is-zoom-out { transform-origin: 20% 0%; }
+  .gwc-pf-hero.portfolio-header-4-2::after {
+    background: linear-gradient(180deg, rgba(0, 0, 0, .1) 0%, rgba(0, 0, 0, .2) 30%, rgba(0, 0, 0, .68) 52%, rgba(0, 0, 0, .86) 100%);
+  }
+}
