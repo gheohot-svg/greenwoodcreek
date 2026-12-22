@@ -8,13 +8,13 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/leistungen/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://greenwoodcreek.de/preise/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/eventfotograf-muenchen/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/hochzeitsfotograf-muenchen/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -504,5 +504,11 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/live-illustration-muenchen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

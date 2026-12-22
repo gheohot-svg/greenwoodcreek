@@ -20,6 +20,10 @@
     return cfg.kategorien[kategorie] || null;
   }
 
+  // Extra "Live-Illustration" nur in den Kategorien aus zusatz.json
+  function liveMoeglich() { return !!zusatzArt() && (cfg.live_illustration || []).indexOf(kategorie) >= 0; }
+  function liveGewaehlt() { return liveMoeglich() && $("b-live").checked; }
+
   function renderCart() {
     var art = zusatzArt(), f = $("b-form"), li = [], extra = 0;
     var base = basePrice(), ab = /^\s*ab\b/i.test(preis);
@@ -28,6 +32,7 @@
       var satz = cfg.stundensatz[art];
       if (stunden) { li.push([stunden + " zusätzliche Stunde" + (stunden > 1 ? "n" : "") + " vor Ort (" + eur(satz) + " je Std.)", eur(stunden * satz)]); extra += stunden * satz; }
       if ($("b-drohne").checked) { li.push(["Drohne", eur(cfg.drohne)]); extra += cfg.drohne; }
+      if (liveGewaehlt()) li.push(["Live-Illustration mit Natalia Melnik", "Preis auf Anfrage"]);
       if ($("b-wunsch").value.trim()) li.push(["Wunschoption", "Preis auf Anfrage"]);
     }
     var ul = $("b-cart-lines"); ul.textContent = "";
@@ -59,6 +64,7 @@
         var art = zusatzArt();
         if (art) {
           $("b-extras").hidden = false;
+          $("b-live-row").hidden = !liveMoeglich();
           $("b-std-note").textContent = "Nur ganze Stunden, mindestens 1 Stunde, wenn Sie Zeit hinzubuchen (bis " + cfg.max_stunden + "). " + eur(cfg.stundensatz[art]) + " netto je Stunde, ohne weitere Anfahrt.";
           $("b-drohne-preis").textContent = "+ " + eur(cfg.drohne) + " netto pro Einsatz";
         }
@@ -67,6 +73,7 @@
     $("b-std-minus").addEventListener("click", function () { if (stunden > 0) { stunden--; renderCart(); } });
     $("b-std-plus").addEventListener("click", function () { if (cfg && stunden < cfg.max_stunden) { stunden++; renderCart(); } });
     $("b-drohne").addEventListener("change", renderCart);
+    $("b-live").addEventListener("change", renderCart);
     $("b-wunsch").addEventListener("input", renderCart);
   }
 
@@ -116,6 +123,8 @@
     d.stunden = art ? stunden : 0;
     d.drohne = art ? $("b-drohne").checked : false;
     d.wunschoption = art ? $("b-wunsch").value.trim() : "";
+    // Läuft über die Wunschoption, damit der Buchungsdienst das Extra ohne Umbau mitspeichert
+    if (liveGewaehlt()) d.wunschoption = "Live-Illustration (Natalia Melnik)" + (d.wunschoption ? "; " + d.wunschoption : "");
     return d;
   }
 
