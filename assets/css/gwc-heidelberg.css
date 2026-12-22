@@ -1,0 +1,33 @@
+/* GREENWOODCREEK – /fotograf-heidelberg/: photo header (Neckar at dusk).
+   Copy sits on the sky, the river stays free below. */
+/* Photo runs up behind the floating navigation */
+body:has(.gwc-hero--photo) { padding-top: 0 !important; }
+.gwc-blog-hero.gwc-hero--photo {
+  isolation: isolate; overflow: hidden;
+  display: flex; align-items: flex-start;
+  min-height: clamp(720px, 100svh, 1000px);
+}
+.gwc-hero--photo .gwc-blog-inner { position: relative; }
+.gwc-hero-photo {
+  /* taller than the header: scroll-reveal.js drifts images by 4% */
+  position: absolute; inset: -6% 0; z-index: -2;
+  width: 100%; height: 112%; max-width: none; object-fit: cover; object-position: 0 100%;
+}
+.gwc-blog-hero.gwc-hero--photo::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, .5) 0%, rgba(0, 0, 0, 0) 62%),
+    linear-gradient(180deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .34) 45%, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, .35) 100%);
+}
+.gwc-hero--photo .gwc-blog-title,
+.gwc-hero--photo .gwc-crumbs,
+.gwc-hero--photo .gwc-blog-kicker { text-shadow: 0 1px 18px rgba(0, 0, 0, .5); }
+.gwc-hero--photo .gwc-blog-lead { color: rgba(241, 236, 230, .92); text-shadow: 0 1px 14px rgba(0, 0, 0, .6); }
+.gwc-hero--photo .gwc-svc-link { color: var(--a-text, #f1ece6) !important; text-shadow: 0 1px 12px rgba(0, 0, 0, .7); }
+@media (max-width: 600px) {
+  .gwc-blog-hero.gwc-hero--photo { min-height: 860px; }
+  .gwc-hero-photo { object-position: 10% 100%; }
+  .gwc-blog-hero.gwc-hero--photo::before {
+    background: linear-gradient(180deg, rgba(0, 0, 0, .66) 0%, rgba(0, 0, 0, .5) 48%, rgba(0, 0, 0, 0) 74%, rgba(0, 0, 0, .35) 100%);
+  }
+}
