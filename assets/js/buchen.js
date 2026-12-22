@@ -32,7 +32,7 @@
       var satz = cfg.stundensatz[art];
       if (stunden) { li.push([stunden + " zusätzliche Stunde" + (stunden > 1 ? "n" : "") + " vor Ort (" + eur(satz) + " je Std.)", eur(stunden * satz)]); extra += stunden * satz; }
       if ($("b-drohne").checked) { li.push(["Drohne", eur(cfg.drohne)]); extra += cfg.drohne; }
-      if (liveGewaehlt()) li.push(["Live-Illustration mit Natalia Melnik", "Preis auf Anfrage"]);
+      if (liveGewaehlt()) li.push(["Live-Illustration mit Natalia Melnikova", "Preis auf Anfrage"]);
       if ($("b-wunsch").value.trim()) li.push(["Wunschoption", "Preis auf Anfrage"]);
     }
     var ul = $("b-cart-lines"); ul.textContent = "";
@@ -124,7 +124,7 @@
     d.drohne = art ? $("b-drohne").checked : false;
     d.wunschoption = art ? $("b-wunsch").value.trim() : "";
     // Läuft über die Wunschoption, damit der Buchungsdienst das Extra ohne Umbau mitspeichert
-    if (liveGewaehlt()) d.wunschoption = "Live-Illustration (Natalia Melnik)" + (d.wunschoption ? "; " + d.wunschoption : "");
+    if (liveGewaehlt()) d.wunschoption = "Live-Illustration (Natalia Melnikova)" + (d.wunschoption ? "; " + d.wunschoption : "");
     return d;
   }
 
