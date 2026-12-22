@@ -7,7 +7,7 @@
      .alt-track    empty scroll distance that drives the timeline
      .alt-contact  "Lassen Sie uns Ihr Projekt besprechen!" + form; it
                    scrolls up over the stage while the last frame of the
-                   flight clip zooms out behind it
+                   flight clip settles behind it, full-bleed
    Colours come from alt-theme.css (black + blood orange).
    ========================================================================== */
 
@@ -232,7 +232,19 @@ body:has(.alt-scene) {
     linear-gradient(180deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0) 75%, rgba(0, 0, 0, .6) 100%);
   opacity: var(--shade, 1);
 }
-.alt-flug { transform-origin: 50% 50%; }
+.alt-flug { overflow: hidden; }
+/* Contact: calm veil over the full-bleed still, running out to black below */
+.alt-flug::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 62%, #000 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .3) 55%, rgba(0, 0, 0, .45) 100%);
+  opacity: var(--veil, 0);
+}
 
 /* ---- Process copy (over the clips) ------------------------------------ */
 .alt-process {
@@ -378,7 +390,7 @@ body:has(.alt-scene) {
   color: var(--alt-text, #f1ece6);
   text-shadow: 0 4px 40px rgba(0, 0, 0, .6);
 }
-.alt-contact-head > p:last-child {
+.alt-contact-head > h2 + p {
   margin: 22px 0 0;
   max-width: 40ch;
   font-family: 'Instrument Sans', sans-serif;

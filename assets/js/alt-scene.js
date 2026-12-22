@@ -16,7 +16,7 @@
      0.95–0.975 copy fades; the last frame stays as a still
 
    q (0..1) — scrolling through .alt-contact, which slides up over the
-     stage: the still zooms out (shrinks into the dark) behind the form.
+     stage: the still stays full-bleed and calms down behind the form.
 
    All clips are encoded with a keyframe every 6 frames and no B-frames
    (near-lossless, see the commit messages for PSNR) so seeking in either
@@ -325,19 +325,19 @@
       seek(2, p);
 
       // 7) Flight clip: comes in out of a soft blur, plays steps 03–04 from
-      //    second 2, its last frame becomes the still that zooms out behind
+      //    second 2, its last frame becomes the full-bleed still behind
       //    the contact.
       var zoomOut = easeInOutSine(q);
       var hin2 = 1 - (1 - h2) * (1 - h2);
-      set(flug, "opacity", (hin2 * lerp(CLIP_OPACITY, 0.55, zoomOut)).toFixed(3));
+      set(flug, "opacity", (hin2 * lerp(CLIP_OPACITY, 0.7, zoomOut)).toFixed(3));
       var fb = (1 - h2) * 12;
       set(flugVideo, "filter", fb > 0.05 ? "blur(" + fb.toFixed(2) + "px)" : "");
-      // ...and runs out on a slow zoom-out while it plays (1.3 → 1)
-      var flugOut = lerp(1.3, 1, easeInOutSine(seg(p, T.flug[0], T.end[1])));
+      // ...and runs out on a slow zoom-out while it plays (1.3 → 1.12), which
+      // the contact finishes (→ 1): the still stays a full-bleed backdrop
+      var flugOut = lerp(1.3, 1.12, easeInOutSine(seg(p, T.flug[0], T.end[1]))) * lerp(1, 1 / 1.12, zoomOut);
       set(flugVideo, "transform", "scale(" + (lerp(1.12, 1, easeOutCubic(h2)) * flugOut).toFixed(4) + ")");
-      set(flug, "transform", "scale(" + lerp(1, 0.58, zoomOut) + ")");
-      set(flug, "borderRadius", lerp(0, 18 / 0.58, zoomOut).toFixed(1) + "px");
-      set(flug, "overflow", zoomOut > 0 ? "hidden" : "");
+      // even veil that keeps headline and form readable over the still
+      set(flug, "--veil", easeInOutSine(clamp(q / 0.5, 0, 1)).toFixed(3));
       // copy shade off while the still sits behind the contact panel
       set(flug, "--shade", (1 - seg(p, T.end[0], 1)).toFixed(3));
       seek(3, p);
