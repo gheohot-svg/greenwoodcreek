@@ -1,0 +1,34 @@
+/* Homepage service cards with photos (modifier on .gwc-svclinks):
+   photo on top, text below, so nothing covers the picture. */
+.gwc-svclinks--foto .gwc-svclinks-grid a {
+  overflow: hidden;
+  padding-top: 0;
+}
+.gwc-svclinks-foto {
+  display: block;
+  margin: 0 -22px 20px;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.gwc-svclinks-foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+  transition: transform .7s cubic-bezier(.22, 1, .36, 1);
+}
+.gwc-svclinks--foto .gwc-svclinks-grid a:hover img,
+.gwc-svclinks--foto .gwc-svclinks-grid a:focus-visible img { transform: scale(1.05); }
+/* Four narrow columns squeeze the titles on small laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .gwc-svclinks--foto .gwc-svclinks-name { font-size: 1.3rem; }
+  .gwc-svclinks--foto .gwc-svclinks-grid a { padding-left: 16px; padding-right: 16px; }
+  .gwc-svclinks-foto { margin-left: -16px; margin-right: -16px; }
+}
+@media (max-width: 991px) { .gwc-svclinks-foto { aspect-ratio: 5 / 4; } }
+@media (prefers-reduced-motion: reduce) {
+  .gwc-svclinks-foto img { transition: none; }
+  .gwc-svclinks--foto .gwc-svclinks-grid a:hover img,
+  .gwc-svclinks--foto .gwc-svclinks-grid a:focus-visible img { transform: none; }
+}
