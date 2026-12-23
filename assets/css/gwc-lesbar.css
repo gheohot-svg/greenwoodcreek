@@ -23,3 +23,15 @@
   .gwc-uu-surf > .column-10 .heading-27 { width: 100%; max-width: none; margin: 0; color: #f1ece6; text-align: center; }
   .gwc-uu-surf > .column-10 .heading-27 em { color: var(--alt-accent-light, #e4442a); }
 }
+
+/* About page: who is behind the camera */
+.gwc-jan { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.gwc-jan-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; text-align: left; }
+.gwc-jan .gwc-jan-title { margin: 0; text-align: left; color: #f1ece6; }
+.gwc-jan .gwc-jan-title em { font-style: normal; display: block; color: var(--alt-accent-light, #e4442a); }
+.gwc-jan .text-24 { max-width: 34em; margin: 0; text-align: left; }
+.gwc-jan-img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.gwc-jan-btn { margin-top: 8px; padding: 14px 26px; border-radius: 999px; background: #a5220f; color: #fff; font: 600 1rem/1.2 "Instrument Sans", system-ui, sans-serif; text-decoration: none; }
+.gwc-jan-btn:hover { background: #bd2c17; }
+.gwc-jan-btn:focus-visible { outline: 2px solid #f1ece6; outline-offset: 3px; }
+@media (max-width: 767px) { .gwc-jan { grid-template-columns: 1fr; } .gwc-jan-img { order: -1; } }
