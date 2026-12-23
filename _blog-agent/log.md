@@ -59,3 +59,4 @@
 - 2026-12-20: /aktuelles/instagram-reels-erstellen/ von Distribb veröffentlicht (Artikel-ID 142962)
 - 2026-12-21: /aktuelles/produktfotografie-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142963)
 - 2026-12-22: /aktuelles/hochzeitsfilm-mannheim/ von Distribb veröffentlicht (Artikel-ID 142964)
+- 2026-12-23: /aktuelles/imagefilm-erstellen/ von Distribb veröffentlicht (Artikel-ID 142965)
