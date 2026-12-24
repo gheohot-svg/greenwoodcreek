@@ -72,3 +72,4 @@
 - [x] 2026-12-21 /aktuelles/produktfotografie-heidelberg/ Produktfotografie Heidelberg: Material, Licht, Preise (Distribb)
 - [x] 2026-12-22 /aktuelles/hochzeitsfilm-mannheim/ Hochzeitsfilm Mannheim: Story, Ton, Musik, Preise (Distribb)
 - [x] 2026-12-23 /aktuelles/imagefilm-erstellen/ Imagefilm erstellen: Der Ablauf in 8 Schritten (Distribb)
+- [x] 2026-12-24 /aktuelles/webdesign-mannheim/ Webdesign Mannheim: Website für lokale Firmen (Distribb)

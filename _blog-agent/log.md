@@ -60,3 +60,4 @@
 - 2026-12-21: /aktuelles/produktfotografie-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142963)
 - 2026-12-22: /aktuelles/hochzeitsfilm-mannheim/ von Distribb veröffentlicht (Artikel-ID 142964)
 - 2026-12-23: /aktuelles/imagefilm-erstellen/ von Distribb veröffentlicht (Artikel-ID 142965)
+- 2026-12-24: /aktuelles/webdesign-mannheim/ von Distribb veröffentlicht (Artikel-ID 142966)
