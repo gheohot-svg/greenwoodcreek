@@ -62,3 +62,4 @@
 - 2026-12-23: /aktuelles/imagefilm-erstellen/ von Distribb veröffentlicht (Artikel-ID 142965)
 - 2026-12-24: /aktuelles/webdesign-mannheim/ von Distribb veröffentlicht (Artikel-ID 142966)
 - 2026-12-25: /aktuelles/eventfotograf-mannheim/ von Distribb veröffentlicht (Artikel-ID 142967)
+- 2026-12-26: /aktuelles/produktfotos-selber-machen/ von Distribb veröffentlicht (Artikel-ID 142968)

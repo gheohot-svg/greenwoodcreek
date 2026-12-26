@@ -74,3 +74,4 @@
 - [x] 2026-12-23 /aktuelles/imagefilm-erstellen/ Imagefilm erstellen: Der Ablauf in 8 Schritten (Distribb)
 - [x] 2026-12-24 /aktuelles/webdesign-mannheim/ Webdesign Mannheim: Website für lokale Firmen (Distribb)
 - [x] 2026-12-25 /aktuelles/eventfotograf-mannheim/ Eventfotograf Mannheim: Licht, Bühne, Lieferung (Distribb)
+- [x] 2026-12-26 /aktuelles/produktfotos-selber-machen/ Produktfotos selber machen: Anleitung mit Handy (Distribb)
