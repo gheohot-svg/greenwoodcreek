@@ -65,3 +65,4 @@
 - 2026-12-26: /aktuelles/produktfotos-selber-machen/ von Distribb veröffentlicht (Artikel-ID 142968)
 - 2026-12-27: /aktuelles/content-creator-muenchen/ von Distribb veröffentlicht (Artikel-ID 142969)
 - 2026-12-28: /aktuelles/hochzeitsvideo-muenchen/ von Distribb veröffentlicht (Artikel-ID 142970)
+- 2026-12-29: /aktuelles/produktvideo-erstellen/ von Distribb veröffentlicht (Artikel-ID 142971)

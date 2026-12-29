@@ -77,3 +77,4 @@
 - [x] 2026-12-26 /aktuelles/produktfotos-selber-machen/ Produktfotos selber machen: Anleitung mit Handy (Distribb)
 - [x] 2026-12-27 /aktuelles/content-creator-muenchen/ Content Creator München: Buchen, Briefen, Preise (Distribb)
 - [x] 2026-12-28 /aktuelles/hochzeitsvideo-muenchen/ Hochzeitsvideo München: Orte, Regeln, Preise (Distribb)
+- [x] 2026-12-29 /aktuelles/produktvideo-erstellen/ Produktvideo erstellen: Anleitung in 7 Schritten (Distribb)
