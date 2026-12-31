@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -562,6 +562,12 @@
   <url>
     <loc>https://greenwoodcreek.de/aktuelles/paarshooting-muenchen/</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greenwoodcreek.de/aktuelles/filmproduktion-heidelberg/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

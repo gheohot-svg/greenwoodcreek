@@ -67,3 +67,4 @@
 - 2026-12-28: /aktuelles/hochzeitsvideo-muenchen/ von Distribb veröffentlicht (Artikel-ID 142970)
 - 2026-12-29: /aktuelles/produktvideo-erstellen/ von Distribb veröffentlicht (Artikel-ID 142971)
 - 2026-12-30: /aktuelles/paarshooting-muenchen/ von Distribb veröffentlicht (Artikel-ID 142972)
+- 2026-12-31: /aktuelles/filmproduktion-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142973)
