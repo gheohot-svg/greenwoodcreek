@@ -81,3 +81,4 @@
 - [x] 2026-12-30 /aktuelles/paarshooting-muenchen/ Paarshooting München: Orte, Tipps und Ablauf (Distribb)
 - [x] 2026-12-31 /aktuelles/filmproduktion-heidelberg/ Filmproduktion Heidelberg: Erklären, zeigen, überzeugen (Distribb)
 - [x] 2027-01-01 /aktuelles/content-plan-erstellen/ Content Plan erstellen: Anleitung mit Vorlage (Distribb)
+- [x] 2027-01-02 /aktuelles/imagefilm-mannheim/ Imagefilm Mannheim: 5 Erzählformen, die wirken (Distribb)

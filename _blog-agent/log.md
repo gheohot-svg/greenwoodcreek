@@ -69,3 +69,4 @@
 - 2026-12-30: /aktuelles/paarshooting-muenchen/ von Distribb veröffentlicht (Artikel-ID 142972)
 - 2026-12-31: /aktuelles/filmproduktion-heidelberg/ von Distribb veröffentlicht (Artikel-ID 142973)
 - 2027-01-01: /aktuelles/content-plan-erstellen/ von Distribb veröffentlicht (Artikel-ID 142974)
+- 2027-01-02: /aktuelles/imagefilm-mannheim/ von Distribb veröffentlicht (Artikel-ID 142975)
